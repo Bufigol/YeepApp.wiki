@@ -2,4 +2,4 @@
 
 ***
 
-![](https://drive.google.com/open?id=0BxAnA25foVE9Y3pRZmFhNENuMW8)
+![](https://image.freepik.com/iconos-gratis/telefono-inteligente-con-pantalla-en-blanco_318-35639.png)
