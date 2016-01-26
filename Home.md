@@ -1,4 +1,5 @@
-# Welcome to the -_-WHICK-_- wiki!
+# The WHICK app wiki!
+## About
 
 ***
 
