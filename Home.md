@@ -12,4 +12,4 @@
 
 ![](http://appicontemplate.com/wp-content/uploads/2015/07/watch@2x.png)
 
-![](https://flic.kr/p/DH16i8][img]https://farm2.staticflickr.com/1699/24749194565_d71230fb23_z.jpg)
+![](https://farm2.staticflickr.com/1699/24749194565_d71230fb23_z.jpg)
