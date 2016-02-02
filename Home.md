@@ -10,6 +10,5 @@
 ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03_z.jpg)
 
 
-![](http://appicontemplate.com/wp-content/uploads/2015/07/watch@2x.png)
 
-![](https://farm2.staticflickr.com/1699/24749194565_d71230fb23_z.jpg)
+
