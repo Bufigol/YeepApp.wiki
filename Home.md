@@ -1,7 +1,8 @@
 # The WHICK app wiki!
 ![Icono app](https://farm2.staticflickr.com/1638/24748868795_b6f0107203_o.png)
 ## About
-
+La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara [http://parse.com/](Parse) como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes.
+Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación.
 ## Desarrollo inicial de Interfaz
        
 
