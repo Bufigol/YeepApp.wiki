@@ -1,11 +1,16 @@
 # Introducción
-Hay varias características de la aplicación que son dignas de mención.
+<p align=justify>Hay varias características de la aplicación que son dignas de mención. Dichas características requieren el desarrollo de código especifico para su correcto funcionamiento. A continuación se detallara el proceso de desarrollo de cada una de las características, con fragmentos de código digno de mención.
+</p>  
 
 # Características
+Listado de caracteristicas:
+* [Splash Screen](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo#splash-screen)
+* [Visita al repositorio](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo#visita-al-repositorio)
+
 ## Splash Screen
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg)
 
-Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el método openApp que se incorpora como la ultima sentencia del método onCreate. El método realiza un intent a la actividad LoginActivity luego de 2000 segundos despues de que se cargue el layout. De esta manera se muesta el layout del Splash Screen (correspondiente a la imagen superior), para que luego de 2 segundos de enseñarla se pase al Login.
+<p align=justify>Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el método openApp que se incorpora como la ultima sentencia del método onCreate. El método realiza un intent a la actividad LoginActivity luego de 2000 segundos despues de que se cargue el layout. De esta manera se muesta el layout del Splash Screen (correspondiente a la imagen superior), para que luego de 2 segundos de enseñarla se pase al Login.</p>
 
 *****
     private void openApp(boolean locationPermission) {
@@ -24,7 +29,7 @@ Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el
 ## Visita al repositorio
 ![Vista dentro de la aplicación](https://farm2.staticflickr.com/1629/24500065520_3a7a1a1085_m.jpg)
 
-Dado que el código de la aplicación es visible para cualquier usuario, se da la opción de visitar el repositorio dentro de la misma.Para ello, se agrego al menú la opción "Ir al repositorio". En el caso de que el usuario seleccione esta opción, se realizara un intent a una actividad llamada WebviewActivity. Esta actividad tiene asociado un solo elemento, en este caso es un WebView,  que ocupa toda la actividad. Una vez que se tiene el elemento WebView en el layout, es necesario configurarlo para asignarle la url que se quiere mostrar(en este caso la del repositorio). Para realizar la configuración, se desarrollo un método que se incorpora al método onCreate.  
+<p align=justify>Dado que el código de la aplicación es visible para cualquier usuario, se da la opción de visitar el repositorio dentro de la misma.Para ello, se agrego al menú la opción "Ir al repositorio". En el caso de que el usuario seleccione esta opción, se realizara un intent a una actividad llamada WebviewActivity. Esta actividad tiene asociado un solo elemento, en este caso es un WebView,  que ocupa toda la actividad. Una vez que se tiene el elemento WebView en el layout, es necesario configurarlo para asignarle la url que se quiere mostrar(en este caso la del repositorio). Para realizar la configuración, se desarrollo un método que se incorpora al método onCreate.</p>  
 ******
 Con este código se le da la funcionalidad a la opción del menú "Ir al repositorio"
 
