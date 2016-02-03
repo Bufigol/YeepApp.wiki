@@ -2,10 +2,10 @@
 # The WHICK app wiki! 
 1. [About](https://github.com/Bufigol/YeepApp/wiki#about)
 2. [Equipo de desarrollo](https://github.com/Bufigol/YeepApp/wiki#equipo-de-desarrollo)
-3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
-4. [Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
-5. [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
-6. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
+3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki#desarrollo-inicial-de-interfaz)
+4. [Login & Registro](https://github.com/Bufigol/YeepApp/wiki#login--registro)
+5. [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki#inbox--friends)
+6. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki#miscel%C3%A1neo)
 7. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
 
 ## About
@@ -17,10 +17,10 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 * [josemanuelCRV](https://github.com/josemanuelCRV)
 * [Bufigol](https://github.com/Bufigol)
 
-## Desarrollo inicial de Interfaz
-## Login & Registro
-## Inbox & Friends
-## Misceláneo
+## [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
+## [Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
+## [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
+## [Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
 # Imagenes de la app
 
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg) ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
