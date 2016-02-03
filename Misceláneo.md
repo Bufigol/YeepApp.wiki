@@ -40,4 +40,5 @@ Al fin y al cabo, el layout en si es muy sensillo, como se ve a continuación.
      </LinearLayout>
 *****
 En la siguiente imagen se puede ver el resultado de la visita al repositorio dentro de la propia aplicación.
+
 ![Vista dentro de la aplicación](https://farm2.staticflickr.com/1474/24168698063_f26f10a699.jpg)
