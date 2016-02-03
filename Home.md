@@ -14,7 +14,7 @@
 
 <p align=justify>La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara
 <a href="http://parse.com/" target="_blank">Parse</a> como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes.
-Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación. </p>
+Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación.</p>
 
 ## Equipo de desarrollo
 
@@ -32,6 +32,13 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 [Ir a la sección Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
 
 ## Inbox & Friends
+
+<p align = "justify">Sin duda alguna la parte central de la aplicación,ya que es donde el usuario va a interactuar de manera mas seguida. Por un lado tenemos la sección de Inbox (o Bandeja de entrada). Y por otro lado se encuentra las relaciones que mantiene el usuario. Por su parte las relaciones entre los usuarios se pueden distinguir dos partes fundamentales, los amigos existentes y la búsqueda de nuevos amigos.</p>
+<p align = "justify">Es por lo anterior que las principales características dignas de mención son:</p>
+
+* Inbox (o Bandeja de entrada)
+* Búsqueda de amigos
+* "Mis Amigos"
 
 [Ir a la sección Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
 
