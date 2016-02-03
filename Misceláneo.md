@@ -5,6 +5,22 @@ Hay varias características de la aplicación que son dignas de mención.
 ## Splash Screen
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg)
 
+Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el método openApp que se incorpora como la ultima sentencia del método onCreate. El método realiza un intent a la actividad LoginActivity luego de 2000 segundos despues de que se cargue el layout. De esta manera se muesta el layout del Splash Screen (correspondiente a la imagen superior), para que luego de 2 segundos de enseñarla se pase al Login.
+
+*****
+    private void openApp(boolean locationPermission) {
+        Handler handler = new Handler();
+        handler.postDelayed(new Runnable() {
+                @Override
+                public void run() {
+                    Intent intent = new Intent(Splash_Screen
+                            .this, LoginActivity.class);
+                    startActivity(intent);
+                    finish();
+                }
+            }, 2000);
+    }
+
 ## Visita al repositorio
 ![Vista dentro de la aplicación](https://farm2.staticflickr.com/1629/24500065520_3a7a1a1085_m.jpg)
 
