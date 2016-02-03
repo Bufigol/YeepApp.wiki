@@ -3,8 +3,8 @@
 En esta parte desarrollamos 2 actidades, las cuales consistían en una en donde los usuarios registrados pudiesen poner su usuario y contraseña y entrar a la app, y otra en la que se pudiesen registrar los nuevos usuarios.
 
 
-//Imagen de captura de pantalla de Login.
-//Imagen de captura de pantalla de Sign Up.
+![Login](https://farm2.staticflickr.com/1527/24122389273_b3a2eb4f05.jpg)
+![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
 
 La activity de Login es la pantalla principal de la app después de que se cargue el splash, y en ella podremos poner nuestro usuario y contraseña, y un botón que al pulsarse, compurebe online si los datos son correctos, y si concuerdan, te permite entrar en la app.
 
