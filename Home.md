@@ -1,12 +1,12 @@
 ![Icono app](https://farm2.staticflickr.com/1638/24748868795_b6f0107203_o.png)
 # The WHICK app wiki! 
-1. About
-2. Equipo de desarrollo
+1. [About](https://github.com/Bufigol/YeepApp/wiki#about)
+2. [Equipo de desarrollo](https://github.com/Bufigol/YeepApp/wiki#equipo-de-desarrollo)
 3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
 4. [Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
 5. [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
 6. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
-7. Imágenes de la aplicación 
+7. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
 
 ## About
 La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara [http://parse.com/](Parse) como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes.
@@ -18,14 +18,9 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 * [Bufigol](https://github.com/Bufigol)
 
 ## Desarrollo inicial de Interfaz
-       
-
 ## Login & Registro
-
 ## Inbox & Friends
-
 ## Misceláneo
-
 # Imagenes de la app
 
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg) ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
