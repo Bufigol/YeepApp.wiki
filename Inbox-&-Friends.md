@@ -1,21 +1,22 @@
-# Inbox and Friends.
+# Introducción
+<p align = "justify"> Sin duda alguna la parte central de la aplicación,ya que es donde el usuario va a interactuar de manera mas seguida. Por un lado tenemos la sección de Inbox (o Bandeja de entrada) que es la sección donde se le mostrara al usuario todos los mensajes nuevos que haya recibido. Y por otro lado se encuentra las relaciones que mantiene el usuario con otros en la aplicación. Por su parte las relaciones entre los usuarios se pueden distinguir dos partes fundamentales, los amigos existentes y la búsqueda de nuevos amigos.</p>
+# Características
+Las principales características a tratar son:
+* Inbox (o Bandeja de entrada)
+* Búsqueda de amigos
+* "Mis Amigos"
 
-La parte central de la aplicación, la cual está dividida en 2 partes:
-
-El fragment de Inbox:
-
+## Inbox
 ![Inbox fragment](https://farm2.staticflickr.com/1632/24172181334_79ca37001b.jpg)
+<p align = "justify">La visualización de la bandeja de entrada se realiza mediante un fragment. En este fragment se cargarán mediante un ListView todas las fotos y vídeos que recibiremos de aquellos usuarios que nosotros tengamos como marcados.</p>
+
+## "Mis Amigos"
 ![amigos](https://farm2.staticflickr.com/1696/24681750732_6f2dffa5c3.jpg)
+<p align = "justify">La visualización de los amigos, al igual que la bandeja de entrada, se visualiza mediante un fragmento. Para la visualización del fragment se tiene un GridView donde aparecerán todos los usuarios que tengamos marcados como amigo. Dichas relaciones de amistad se encuentran almacenadas en <a href ="http://parse.com/" target="_blank">Parse</a>, por lo cual es necesario realizar una consulta para obtener las amistades. Una vez obtenidas las amistades del usuario, se le mostraran en conjunto a sus avatares obtenidos desde <a href="https://es.gravatar.com/" target="_blank">Gravatar</a>. Dado el caso de que algún usuario no este registrado en dicha web (o en su defecto se haya registrado en la aplicación con uno diferente) se le asignara una imagen predefinida. Esto permitirá que se pueda visualizar a los diferentes usuarios de manera más rápida.</p>
 
-En este fragment se cargarán mediante un ListView todas las fotos y vídeos que recibiremos de aquellos usuarios que nosotros tengamos como marcados.
+## Búsqueda de amigos
+![check friends](https://farm2.staticflickr.com/1539/24774093726_2382a3a4ce.jpg)
 
-En el siguiente fragment, tendremos un GridView donde aparecerán todos los usuarios que tengamos marcados y sus avatares de Gravatar (En caso de que el correo que el que se registraron no tiene imagen asociada a Gravatar, se cargará una por defecto.), de tal manera que podremos visualizar al usuario de manera más rápida.
-
-![check frienda](https://farm2.staticflickr.com/1539/24774093726_2382a3a4ce.jpg)
-
-Además, tendremos en la esquina superior derecha un menú desplegable en el que tendremos 3 opciones, las cuales serán: Para salir de la aplicación, de tal manera que el usuario y la contraseña se borrarán de la memoria y será imposible volver a entrar sin éstas.; Para ver la configuración de la aplicación,la cual no está disponible aún ; Y la funcionalidad de editar usuarios, que nos llevará a otra actividad donde podremos seleccionar y deseleccionar los usuarios que se mostrarán en nuestro fragment y de los cuales podremos recibir contenido.
-
-De manera adicional, tendremos un botón a la izquierda del menú desplegable que tiene el símbolo de una cámara de fotos, el cual permitiría usar la cámara para poder generar imágenes y vídeo y subirlo a la aplicación. Esta funcionalidad todavía no está disponible.
-
-
- 
+<p align = "justify">
+Dentro del menú desplegable se encuentra la opción "Edit Friends". Dicha opción realiza un cambio de actividad donde podremos seleccionar y/o eliminar a otros usuarios como amigos. Los usuarios que finalmente sean seleccionados como amigos quedara registrados dentro de una relación en <a href ="http://parse.com/" target="_blank">Parse</a>. Tanto para la búsqueda de usuarios existentes,la incorporación de nuevos amigos o la eliminación de los amgios, es necesario realizar el envío de los datos a Parse.
+</p>
