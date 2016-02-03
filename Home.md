@@ -21,6 +21,12 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 ## [Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
 ## [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
 ## [Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
+Hay varias características de la aplicación que son dignas de mención.  Estas características son:
+* Splash Screen
+* Visita al repositorio
+
+[Ir a sección Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
+
 # Imagenes de la app
 
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg) ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
