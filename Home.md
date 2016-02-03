@@ -18,10 +18,19 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 * [josemanuelCRV](https://github.com/josemanuelCRV)
 * [Bufigol](https://github.com/Bufigol)
 
-## [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
-## [Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
-## [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
-## [Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
+## Desarrollo inicial de Interfaz
+
+[Ir a la sección Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
+
+## Login & Registro
+
+[Ir a la sección Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
+
+## Inbox & Friends
+
+[Ir a la sección Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
+
+## Misceláneo
 Hay varias características de la aplicación que son dignas de mención.  Estas características son:
 * Splash Screen
 * Visita al repositorio
