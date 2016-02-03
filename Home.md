@@ -1,5 +1,7 @@
 ![Icono app](https://farm2.staticflickr.com/1638/24748868795_b6f0107203_o.png)
+
 # The WHICK app wiki! 
+
 1. [About](https://github.com/Bufigol/YeepApp/wiki#about)
 2. [Equipo de desarrollo](https://github.com/Bufigol/YeepApp/wiki#equipo-de-desarrollo)
 3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki#desarrollo-inicial-de-interfaz)
@@ -9,10 +11,13 @@
 7. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
 
 ## About
+
 <p align=justify>La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara
 <a href="http://parse.com/" target="_blank">Parse</a> como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes.
-Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación.</p>
+Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación. </p>
+
 ## Equipo de desarrollo
+
 El equipo de desarrllo detras de este proyecto esta condormado por los siguientes usuarios:
 * [Javrom95](https://github.com/Javrom95)
 * [josemanuelCRV](https://github.com/josemanuelCRV)
@@ -31,7 +36,8 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 [Ir a la sección Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
 
 ## Misceláneo
-Hay varias características de la aplicación que son dignas de mención.  Estas características son:
+Hay varias características de la aplicación que son dignas de mención. Dichas características requieren el desarrollo de código especifico para su correcto funcionamiento. A continuación se detallara el proceso de desarrollo de cada una de las características, con fragmentos de código digno de mención.
+Listado de caracteristicas:
 * Splash Screen
 * Visita al repositorio
 
