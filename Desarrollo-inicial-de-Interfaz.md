@@ -63,3 +63,22 @@ Sustituido el texto de las pestañas por dos iconos (archive & people).
 ## Pantalla Principal
 ## Personalizaciones
 ## Estilos y Temas
+
+
+
+***
+
+<div align="left">
+<table>
+<tr> 
+  <td><strong><a href="https://github.com/Bufigol/YeepApp/wiki">Volver a Home</a></strong></td>
+</tr>
+</table>
+</div>
+
+ <p align="right">
+ ![](http://infectorweb.esy.es/imagenes/flechaarriba.png)
+</p>
+
+
+***
