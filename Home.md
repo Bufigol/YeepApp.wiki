@@ -12,9 +12,7 @@
 
 ## About
 
-<p align=justify>La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara
-<a href="http://parse.com/" target="_blank">Parse</a> como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes.
-Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación.</p>
+<p align=justify>La idea detrás de este proyecto es desarrollar una aplicación de mensajería de archivos multimedia (fotos y vídeos), donde la visualización de los mismos sea por un tiempo limitado. Para el desarrollo del proyecto se ocupara <a href="http://parse.com/" target="_blank">Parse</a> como servicio de backend, donde se almacenaran los datos de los usuarios y el envío de mensajes. Para el desarrollo del proyecto el equipo de desarrollo optó por adoptar el proceso de desarrollo Scrum. Dentro de la planificación del proyecto, se dividió el mismo en tres puntos importantes: Desarrollo de código, Desarrollo de Interfaz y Refactorización y documentación.</p>
 
 ## Equipo de desarrollo
 
@@ -28,6 +26,12 @@ El equipo de desarrllo detras de este proyecto esta condormado por los siguiente
 [Ir a la sección Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki/Desarrollo-inicial-de-Interfaz)
 
 ## Login & Registro
+
+<p align=justify>Dado que por las características del proyecto, se planteo la necesidad de llevar un control de los usuarios. Es por esto que se decidió utilizar <a href="http://parse.com/" target="_blank">Parse</a> como servicio de backend para tener el registro de los Usuarios. Y es por esto ultimo que se desarrollaron dos actidades, las cuales consistían por un lado que un nuevo usuario se pudiese registrar dentro de la misma aplicación, y por otro lado los usuarios ya registrados pudiesen iniciar sesión en la aplicación.
+Dicho lo anterior, es interesante destacar los conceptos:
+</p>
+* Actividad Registro (Sign Up)
+* Actividad Inicio de sesión (Login)
 
 [Ir a la sección Login & Registro](https://github.com/Bufigol/YeepApp/wiki/Login-&-Registro)
 
