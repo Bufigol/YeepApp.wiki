@@ -67,18 +67,11 @@ Sustituido el texto de las pestañas por dos iconos (archive & people).
 
 
 ***
-
-<div align="left">
-<table>
-<tr> 
-  <td><strong><a href="https://github.com/Bufigol/YeepApp/wiki">Volver a Home</a></strong></td>
-</tr>
-</table>
+<div align="center">
+    <table>
+      <tr> 
+        <td><strong><a href="https://github.com/Bufigol/YeepApp/wiki">Volver a Home</a></strong></td>
+      </tr>
+    </table>
 </div>
-
- <p align="right">
- ![](http://infectorweb.esy.es/imagenes/flechaarriba.png)
-</p>
-
-
 ***
