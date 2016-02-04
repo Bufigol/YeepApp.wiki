@@ -73,8 +73,7 @@ Dado que se tiene intención de avisarle al usuario de cualquier incidencia, se 
 
 ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
 
-En la esquina inferior derecha pusimos un texto que al pulsar sobre él te permite ir a la actividad para registrarse, en la cual tenemos 3 campos: El de usuario, que nos permitirá poner el nombre de nuestro usuario; el de contraseña, que nos permite poner la nueva contraseña que vamos a usar; y el de email, en el cual comprobará que el texto introducido tiene formato de email.
-
-Además, cuenta con 2 botones: El de registrarse, el cual al accionarse comprueba que todos los campos estén correctos y con sus correspondientes formatos ; y el de cancelar, el cual nos devolverá a la pantalla de Login.
+<p align=justify>En la esquina inferior derecha pusimos un texto que al pulsar sobre él te permite ir a la actividad para registrarse, en la cual tenemos 3 campos: El de usuario, que nos permitirá poner el nombre de nuestro usuario; el de contraseña, que nos permite poner la nueva contraseña que vamos a usar; y el de email, en el cual comprobará que el texto introducido tiene formato de email.</p>
+<p align=justify>Además, cuenta con 2 botones: El de registrarse, el cual al accionarse comprueba que todos los campos estén correctos y con sus correspondientes formatos ; y el de cancelar, el cual nos devolverá a la pantalla de Login.</p>
 
 
