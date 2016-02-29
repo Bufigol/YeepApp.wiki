@@ -7,9 +7,9 @@
 3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki#desarrollo-inicial-de-interfaz)
 4. [Login & Registro](https://github.com/Bufigol/YeepApp/wiki#login--registro)
 5. [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki#inbox--friends)
-6. [Envío de mensajes](https://github.com/Bufigol/YeepApp/wiki/Envio-de-Mensajes)
-6. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki#miscel%C3%A1neo)
-7. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
+6. [Envío de mensajes](https://github.com/Bufigol/YeepApp/wiki#envio-de-mensajes)
+7. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki#miscel%C3%A1neo)
+8. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
 
 ## About
 
