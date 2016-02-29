@@ -10,12 +10,14 @@ Listado de caracteristicas:
 ## Splash Screen
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg)
 
-<p align=justify>Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el método openApp que se incorpora como la ultima sentencia del método onCreate. El método realiza un intent a la actividad LoginActivity luego de 2000 segundos despues de que se cargue el layout. De esta manera se muesta el layout del Splash Screen (correspondiente a la imagen superior), para que luego de 2 segundos de enseñarla se pase al Login.</p>
+<p align=justify>Para lograr mostrar el layout correspondiente al Splash Screen, se desarrollo el método openApp que se incorpora como la ultima sentencia del método onCreate. El método realiza un intent a la actividad LoginActivity luego de 2000 segundos despues de que se cargue el layout. De esta manera se muesta el layout del Splash Screen (correspondiente a la imagen superior), para que luego de 2 segundos de enseñarla se pase al Login en el caso de que no se halla iniciado sesión previamente.En el caso de que si se halla iniciado sesión se envía al usuario al Main Activity.</p>
 
 *****
-    private void openApp(boolean locationPermission) {
+    private void openApp() {
         Handler handler = new Handler();
-        handler.postDelayed(new Runnable() {
+        if(ParseUser.getCurrentUser() == null){
+
+            handler.postDelayed(new Runnable() {
                 @Override
                 public void run() {
                     Intent intent = new Intent(Splash_Screen
@@ -24,6 +26,17 @@ Listado de caracteristicas:
                     finish();
                 }
             }, 2000);
+        }else{
+            handler.postDelayed(new Runnable() {
+                @Override
+                public void run() {
+                    Intent intent = new Intent(Splash_Screen
+                            .this, MainActivity.class);
+                    startActivity(intent);
+                    finish();
+                }
+            }, 2000);
+        }
     }
 
 ## Visita al repositorio
