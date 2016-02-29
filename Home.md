@@ -7,6 +7,7 @@
 3. [Desarrollo inicial de Interfaz](https://github.com/Bufigol/YeepApp/wiki#desarrollo-inicial-de-interfaz)
 4. [Login & Registro](https://github.com/Bufigol/YeepApp/wiki#login--registro)
 5. [Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki#inbox--friends)
+6. [Envío de mensajes](https://github.com/Bufigol/YeepApp/wiki/Envio-de-Mensajes)
 6. [Misceláneo](https://github.com/Bufigol/YeepApp/wiki#miscel%C3%A1neo)
 7. [Imágenes de la aplicación](https://github.com/Bufigol/YeepApp/wiki#imagenes-de-la-app)
 
@@ -45,6 +46,11 @@ Dicho lo anterior, es interesante destacar los conceptos:
 * "Mis Amigos"
 
 [Ir a la sección Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
+
+## Envio de Mensajes
+[Por desarrollar]
+
+[Ir a la sección Envío de mensajes](https://github.com/Bufigol/YeepApp/wiki/Envio-de-Mensajes)
 
 ## Misceláneo
 Hay varias características de la aplicación que son dignas de mención. Dichas características requieren el desarrollo de código especifico para su correcto funcionamiento. A continuación se detallara el proceso de desarrollo de cada una de las características, con fragmentos de código digno de mención.
