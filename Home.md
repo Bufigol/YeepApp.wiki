@@ -1,6 +1,6 @@
 ![Icono app](https://farm2.staticflickr.com/1638/24748868795_b6f0107203_o.png)
 
-# The WHICK app wiki! 
+# The WISH app wiki! 
 
 1. [About](https://github.com/Bufigol/YeepApp/wiki#about)
 2. [Equipo de desarrollo](https://github.com/Bufigol/YeepApp/wiki#equipo-de-desarrollo)
