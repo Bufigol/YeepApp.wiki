@@ -48,7 +48,10 @@ Dicho lo anterior, es interesante destacar los conceptos:
 [Ir a la sección Inbox & Friends](https://github.com/Bufigol/YeepApp/wiki/Inbox-&-Friends)
 
 ## Envio de Mensajes
-[Por desarrollar]
+
+<p align="justify">
+En esta sección os mostramos cómo los mensajes son enviados, desde el proceso de seleccionar la opción multimedia, elegir el archivo, los usuarios y mandarlo.
+</p>
 
 [Ir a la sección Envío de mensajes](https://github.com/Bufigol/YeepApp/wiki/Envio-de-Mensajes)
 
