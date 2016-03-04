@@ -60,8 +60,15 @@ Listado de caracteristicas:
 
 [Ir a sección Misceláneo](https://github.com/Bufigol/YeepApp/wiki/Miscel%C3%A1neo)
 
-# Imagenes de la app
-
+# Imágenes de la app
+## Imágenes en móvil
 ![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg) ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
 ![Login](https://farm2.staticflickr.com/1671/24722990396_94d9974011.jpg) ![Main Activity](https://farm2.staticflickr.com/1689/25185371621_4cb2155cec.jpg)
 ![Friends](https://farm2.staticflickr.com/1694/24651966713_ec11609020.jpg) ![Enviar Mensaje](https://farm2.staticflickr.com/1587/24982918970_8849526ffd.jpg)
+
+## Imágenes en tablet
+
+![Login tablet](https://farm2.staticflickr.com/1717/24865531154_99eca80aa2.jpg)
+![Friends tablet](https://farm2.staticflickr.com/1567/25403263471_c03c8fba11.jpg)
+![Inbox tablet](https://farm2.staticflickr.com/1637/24865531094_dc5ac16145.jpg)
+![Menu de opciones](https://farm2.staticflickr.com/1583/25377621572_ac5e9157f0.jpg)
