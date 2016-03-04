@@ -35,11 +35,6 @@ El botón flotante sobre el fragmento de friendsfragment si se presiona aparece 
 
 <p align ="justify">
 Desde las cuales, podremos seleccionar un archivo multimedia desde la galería O abriendo la cámara para poder generarlo en el momento.
-</p>
-
-
-
-<p align="justify">
 Después, ésto nos llevará a una actividad donde se nos mostrarán todos los amigos que tenemos agregados, y donde seleccionaremos a quienes queremos mandarle ese archivo multimedia, la acción se realizará mediante un botón flotante seleccionado en la esquina inferior derecha.
 </p>
 
