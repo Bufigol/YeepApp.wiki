@@ -24,14 +24,14 @@ Dentro del menú desplegable se encuentra la opción "Edit Friends". Dicha opci�
 //INSERTAR FOTO DE NUEVO GRIDVIEW.
 
 <p align = "justify">
-El botón de acceso a las funciones multimedia fue retirado para en su lugar, poner uno flotante sobre el fragmento de friendsfragment, en el cual si presionamos aparecerá un menú con 4 opciones:
+El botón flotante sobre el fragmento de friendsfragment si se presiona aparece un menú con 4 opciones:
 -Take picture.
 -Take video.
 -Choice picture.
 -Choice video.
 </p>
 
-//INSERTAR FOTO DEL MENÚ DE MULTIMEDIA.
+![Menu de opciones](https://farm2.staticflickr.com/1583/25377621572_ac5e9157f0.jpg)
 
 <p align ="justify">
 Desde las cuales, podremos seleccionar un archivo multimedia desde la galería O abriendo la cámara para poder generarlo en el momento.
