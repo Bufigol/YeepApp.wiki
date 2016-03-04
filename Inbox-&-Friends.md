@@ -38,7 +38,7 @@ Desde las cuales, podremos seleccionar un archivo multimedia desde la galería O
 
 Después, ésto nos llevará a una actividad donde se nos mostrarán todos los amigos que tenemos agregados, y donde seleccionaremos a quienes queremos mandarle ese archivo multimedia, la acción se realizará mediante un botón flotante seleccionado en la esquina inferior derecha.
 
-//INSERTAR FOTO DE INBOXFRAGMENT.
+![Friends](https://farm2.staticflickr.com/1694/24651966713_ec11609020.jpg) ![Enviar Mensaje]
 
 Después de ser mandado, el usuario podrá realizar un movimiento de swipe refresh para actualizar la bandeja de entrada, donde el listview se llenará de los mensajes, indicando la persona que lo ha enviado y si es imagen o vídeo.
 
