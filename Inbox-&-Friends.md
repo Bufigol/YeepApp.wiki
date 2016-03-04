@@ -20,3 +20,28 @@ Las principales características a tratar son:
 <p align = "justify">
 Dentro del menú desplegable se encuentra la opción "Edit Friends". Dicha opción realiza un cambio de actividad donde podremos seleccionar y/o eliminar a otros usuarios como amigos. Los usuarios que finalmente sean seleccionados como amigos quedara registrados dentro de una relación en <a href ="http://parse.com/" target="_blank">Parse</a>. Tanto para la búsqueda de usuarios existentes,la incorporación de nuevos amigos o la eliminación de los amgios, es necesario realizar el envío de los datos a Parse.
 </p>
+
+//INSERTAR FOTO DE NUEVO GRIDVIEW.
+
+<p align = "justify">
+El botón de acceso a las funciones multimedia fue retirado para en su lugar, poner uno flotante sobre el fragmento de friendsfragment, en el cual si presionamos aparecerá un menú con 4 opciones:
+-Take picture.
+-Take video.
+-Choice picture.
+-Choice video.
+
+//INSERTAR FOTO DEL MENÚ DE MULTIMEDIA.
+
+Desde las cuales, podremos seleccionar un archivo multimedia desde la galería O abriendo la cámara para poder generarlo en el momento.
+
+//INSERTAR FOTO DE SELECCIÓN DE AMIGOS.
+
+Después, ésto nos llevará a una actividad donde se nos mostrarán todos los amigos que tenemos agregados, y donde seleccionaremos a quienes queremos mandarle ese archivo multimedia, la acción se realizará mediante un botón flotante seleccionado en la esquina inferior derecha.
+
+//INSERTAR FOTO DE INBOXFRAGMENT.
+
+Después de ser mandado, el usuario podrá realizar un movimiento de swipe refresh para actualizar la bandeja de entrada, donde el listview se llenará de los mensajes, indicando la persona que lo ha enviado y si es imagen o vídeo.
+
+
+</p>
+
