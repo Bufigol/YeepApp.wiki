@@ -65,8 +65,9 @@ Listado de caracteristicas:
 
 # Imágenes de la app
 ## Imágenes en móvil
-![Splash Scren](https://farm2.staticflickr.com/1699/24749194565_d71230fb23.jpg) ![Registro](https://farm2.staticflickr.com/1518/24723046686_da5f7bac03.jpg)
-![Login](https://farm2.staticflickr.com/1671/24722990396_94d9974011.jpg) ![Main Activity](https://farm2.staticflickr.com/1689/25185371621_4cb2155cec.jpg)
+
+![Splash Scren](https://farm2.staticflickr.com/1492/25470769976_6cd7d303e1.jpg)  ![Login](https://farm2.staticflickr.com/1698/25129354819_799137837a.jpg)
+![Registro](https://farm2.staticflickr.com/1560/25201293880_82c6bf82ce.jpg) ![Main Activity](https://farm2.staticflickr.com/1689/25185371621_4cb2155cec.jpg)
 ![Friends](https://farm2.staticflickr.com/1694/24651966713_ec11609020.jpg) ![Enviar Mensaje](https://farm2.staticflickr.com/1587/24982918970_8849526ffd.jpg)
 
 ## Imágenes en tablet
