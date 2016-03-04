@@ -17,11 +17,13 @@ Las principales características a tratar son:
 ## Búsqueda de amigos
 ![check friends](https://farm2.staticflickr.com/1539/24774093726_2382a3a4ce.jpg)
 
+
+
 <p align = "justify">
 Dentro del menú desplegable se encuentra la opción "Edit Friends". Dicha opción realiza un cambio de actividad donde podremos seleccionar y/o eliminar a otros usuarios como amigos. Los usuarios que finalmente sean seleccionados como amigos quedara registrados dentro de una relación en <a href ="http://parse.com/" target="_blank">Parse</a>. Tanto para la búsqueda de usuarios existentes,la incorporación de nuevos amigos o la eliminación de los amgios, es necesario realizar el envío de los datos a Parse.
 </p>
 
-//INSERTAR FOTO DE NUEVO GRIDVIEW.
+## Mandando mensajes.
 
 <p align = "justify">
 El botón flotante sobre el fragmento de friendsfragment si se presiona aparece un menú con 4 opciones:
