@@ -48,3 +48,5 @@ Después, ésto nos llevará a una actividad donde se nos mostrarán todos los a
 <p align="justify">
 Después de ser mandado, el usuario podrá realizar un movimiento de swipe refresh para actualizar la bandeja de entrada, donde el listview se llenará de los mensajes, indicando la persona que lo ha enviado y si es imagen o vídeo.
 </p>
+
+![Inbox tablet](https://farm2.staticflickr.com/1637/24865531094_dc5ac16145.jpg)
