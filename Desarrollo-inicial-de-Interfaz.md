@@ -57,35 +57,34 @@ Sustituido el texto de las pestañas por dos iconos (archive & people).
 
 * Creados los Layout de Friend_Layout_Fragment y de Inbox_Layout_Fragment.
 
-*Nuevo layout  EditFriendsActivity.
-EditFriendsActivity  cuenta con ListView para mostrar todos los amigos y un ProgressBar indicando la ejecución de la consulta en curso.
+* Nuevo layout  EditFriendsActivity.
+* EditFriendsActivity  cuenta con ListView para mostrar todos los amigos y un ProgressBar indicando la ejecución de la consulta en curso.
 
-*Creamos un botón en el actionbar para poder llevar en un futuro a un menú que nos muestre las opciones disponibles en multimedia.
+* Creamos un botón en el actionbar para poder llevar en un futuro a un menú que nos muestre las opciones disponibles en multimedia.
 
-*Creada la actividad en la que se mostrarán los usuarios registrados que checks múltiples, podemos seleccionar y de-seleccionar amigos, guardando esta selección.
+* Creada la actividad en la que se mostrarán los usuarios registrados que checks múltiples, podemos seleccionar y de-seleccionar amigos, guardando esta selección.
 
-*Creado el GridView en el que se mostrarán nuestra lista de amigos seleccionados. De momento solo muestra una imagen default.
+* Creado el GridView en el que se mostrarán nuestra lista de amigos seleccionados. De momento solo muestra una imagen default.
 
-*GridView muestra imágenes default desde Gravatar.
+* GridView muestra imágenes default desde Gravatar.
 
-*Actualización del Splash Screen y Login.
+* Actualización del Splash Screen y Login.
 
-*Inserción de WebView para ver la web de repositorio, a la cual podremos acceder .
+* Inserción de WebView para ver la web de repositorio, a la cual podremos acceder .
 
-*Inserción de botón en el actionbar
+* Inserción de botón en el actionbar
 
-*Creada la actividad en la que se mostrarán los amigos con que checks múltiples, podemos seleccionar y de-seleccionar amigos, guardando esta selección para mandarles el multimedia.
+* Creada la actividad en la que se mostrarán los amigos con que checks múltiples, podemos seleccionar y de-seleccionar amigos, guardando esta selección para mandarles el multimedia.
 
-*Inserción del botón para enviar el archivo multimedia a los amigos seleccionados.
+* Inserción del botón para enviar el archivo multimedia a los amigos seleccionados.
 
-*Creación del layout que llevará el listview donde se mostrarán los mensajes que tenga cada usuario.
+* Creación del layout que llevará el listview donde se mostrarán los mensajes que tenga cada usuario.
 
-*Inserción de un botón flotante en el fragmento de friends fragment, desde el cual podremos elegir si mandar o capturar el archivo multimedia.
-El botón en el actionbar se quita.
+* Inserción de un botón flotante en el fragmento de friends fragment, desde el cual podremos elegir si mandar o capturar el archivo multimedia. El botón en el actionbar se quita.
 
-*Modificado el GridView del friendsfragment para mejorar el diseño de éste, añadiendo imágenes centradas, márgenes y un scrollbar en el caso de que haya un número significativo de amigos.
+* Modificado el GridView del friendsfragment para mejorar el diseño de éste, añadiendo imágenes centradas, márgenes y un scrollbar en el caso de que haya un número significativo de amigos.
 
-*Modificado el diseño del background de la pantalla de Login y la de SignUp.
+* Modificado el diseño del background de la pantalla de Login y la de SignUp.
 
 
 
