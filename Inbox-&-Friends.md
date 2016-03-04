@@ -11,7 +11,7 @@ Las principales características a tratar son:
 <p align = "justify">La visualización de la bandeja de entrada se realiza mediante un fragment. En este fragment se cargarán mediante un ListView todas las fotos y vídeos que recibiremos de aquellos usuarios que nosotros tengamos como marcados.</p>
 
 ## "Mis Amigos"
-![amigos](https://farm2.staticflickr.com/1696/24681750732_6f2dffa5c3.jpg)
+![Friends](https://farm2.staticflickr.com/1694/24651966713_ec11609020.jpg)
 <p align = "justify">La visualización de los amigos, al igual que la bandeja de entrada, se visualiza mediante un fragmento. Para la visualización del fragment se tiene un GridView donde aparecerán todos los usuarios que tengamos marcados como amigo. Dichas relaciones de amistad se encuentran almacenadas en <a href ="http://parse.com/" target="_blank">Parse</a>, por lo cual es necesario realizar una consulta para obtener las amistades. Una vez obtenidas las amistades del usuario, se le mostraran en conjunto a sus avatares obtenidos desde <a href="https://es.gravatar.com/" target="_blank">Gravatar</a>. Dado el caso de que algún usuario no este registrado en dicha web (o en su defecto se haya registrado en la aplicación con uno diferente) se le asignara una imagen predefinida. Esto permitirá que se pueda visualizar a los diferentes usuarios de manera más rápida.</p>
 
 ## Búsqueda de amigos
